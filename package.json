@@ -66,8 +66,8 @@
   "devDependencies": {
     "@types/node": "24.19.5",
     "npm": "11.21.3",
-    "sass": "1.109.0",
+    "sass": "2.1.0",
     "typed-css-imports": "link:",
-    "typescript": "7.1.0-dev.20261018.1"
+    "typescript": "7.1.2"
   }
 }
